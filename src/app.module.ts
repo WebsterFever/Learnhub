@@ -25,6 +25,7 @@ import { AnnouncementsModule } from './announcements/announcements.module';
 import { NotificationsModule } from './notifications/notifications.module';
 import { SubscriptionsModule } from './subscriptions/subscriptions.module';
 import { RefreshTokensModule } from './refresh-tokens/refresh-tokens.module';
+import { CouponsModule } from './coupons/coupons.module';
 
 @Module({
   imports: [
@@ -52,6 +53,7 @@ import { RefreshTokensModule } from './refresh-tokens/refresh-tokens.module';
     NotificationsModule,
     SubscriptionsModule,
     RefreshTokensModule,
+    CouponsModule,
   ],
   controllers: [AppController],
   providers: [AppService],
